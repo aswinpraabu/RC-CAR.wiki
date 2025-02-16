@@ -1,3 +1,3 @@
 Welcome to the RC-CAR wiki!
 
-I don't know what I'm doing 
+Just exploring github. I don't know what I'm doing 
